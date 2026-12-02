@@ -80,9 +80,11 @@
       <AssemblyReference>TestAutomationFramework_SampleLatest.Core</AssemblyReference>
       <AssemblyReference>Microsoft.Extensions.DependencyModel</AssemblyReference>
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Given / When / Then test case, run inside the TestExecutionTemplate: Config is loaded and SetUp has run before Given; TearDown runs after Then. Read settings as Config(&quot;Name&quot;).&#xA;Screenshots: a test that throws is captured by the template. To keep evidence at a step, add a Verify Expression on True with Take screenshot on success; it appears in Test Manager inline with the run." DisplayName="Test case" sap:VirtualizedContainerService.HintSize="743.6,3469.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap2010:Annotation.AnnotationText="Given / When / Then test case, run inside the TestExecutionTemplate: Config is loaded and SetUp has run before Given; TearDown runs after Then. Read settings as Config(&quot;Name&quot;).&#xA;Screenshots: a test that throws is captured by the template. To keep evidence at a step, add a Verify Expression on True with Take screenshot on success; it appears in Test Manager inline with the run." DisplayName="Test case" sap:VirtualizedContainerService.HintSize="649.6,3469.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -94,11 +96,9 @@
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <ui:InvokeCode ContinueOnError="{x:Null}" Code="If in_ProcessName Is Nothing OrElse in_ProcessName.Length = 0 Then&#xD;&#xA;    Console.WriteLine(&quot;DEBUG: in_ProcessName is Nothing or Empty!&quot;)&#xD;&#xA;Else&#xD;&#xA;    Console.WriteLine(&quot;DEBUG: Array count = &quot; &amp; in_ProcessName.Length.ToString())&#xD;&#xA;    For Each rawName As String In in_ProcessName&#xD;&#xA;        If String.IsNullOrWhiteSpace(rawName) Then Continue For&#xD;&#xA;&#xD;&#xA;        Dim procName As String = rawName.Trim()&#xD;&#xA;        If procName.EndsWith(&quot;.exe&quot;, System.StringComparison.OrdinalIgnoreCase) Then&#xD;&#xA;            procName = procName.Substring(0, procName.Length - 4)&#xD;&#xA;        End If&#xD;&#xA;&#xD;&#xA;        Dim processes As System.Diagnostics.Process() = System.Diagnostics.Process.GetProcessesByName(procName)&#xD;&#xA;        Console.WriteLine(&quot;DEBUG: Found &quot; &amp; processes.Length.ToString() &amp; &quot; processes for '&quot; &amp; procName &amp; &quot;'&quot;)&#xD;&#xA;&#xD;&#xA;        For Each proc As System.Diagnostics.Process In processes&#xD;&#xA;            Try&#xD;&#xA;                If Not proc.HasExited Then&#xD;&#xA;                    proc.Kill()&#xD;&#xA;                    proc.WaitForExit(5000)&#xD;&#xA;                End If&#xD;&#xA;            Catch ex As System.Exception&#xD;&#xA;                Console.WriteLine(&quot;DEBUG ERROR killing &quot; &amp; procName &amp; &quot; (PID &quot; &amp; proc.Id &amp; &quot;): &quot; &amp; ex.Message)&#xD;&#xA;            Finally&#xD;&#xA;                proc.Dispose()&#xD;&#xA;            End Try&#xD;&#xA;        Next&#xD;&#xA;    Next&#xD;&#xA;End If" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="616,188" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+      <ui:InvokeCode ContinueOnError="{x:Null}" Code="If in_ProcessName Is Nothing OrElse in_ProcessName.Length = 0 Then&#xA;    Console.WriteLine(&quot;DEBUG: in_ProcessName is Nothing or Empty!&quot;)&#xA;Else&#xA;    Console.WriteLine(&quot;DEBUG: Array count = &quot; &amp; in_ProcessName.Length.ToString())&#xA;    For Each rawName As String In in_ProcessName&#xA;        If String.IsNullOrWhiteSpace(rawName) Then Continue For&#xA;&#xA;        Dim procName As String = rawName.Trim()&#xA;        If procName.EndsWith(&quot;.exe&quot;, System.StringComparison.OrdinalIgnoreCase) Then&#xA;            procName = procName.Substring(0, procName.Length - 4)&#xA;        End If&#xA;&#xA;        Dim processes As System.Diagnostics.Process() = System.Diagnostics.Process.GetProcessesByName(procName)&#xA;        Console.WriteLine(&quot;DEBUG: Found &quot; &amp; processes.Length.ToString() &amp; &quot; processes for '&quot; &amp; procName &amp; &quot;'&quot;)&#xA;&#xA;        For Each proc As System.Diagnostics.Process In processes&#xA;            Try&#xA;                If Not proc.HasExited Then&#xA;                    proc.Kill()&#xA;                    proc.WaitForExit(5000)&#xA;                End If&#xA;            Catch ex As System.Exception&#xA;                Console.WriteLine(&quot;DEBUG ERROR killing &quot; &amp; procName &amp; &quot; (PID &quot; &amp; proc.Id &amp; &quot;): &quot; &amp; ex.Message)&#xA;            Finally&#xA;                proc.Dispose()&#xA;            End Try&#xA;        Next&#xA;    Next&#xA;End If" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="616,188" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
         <ui:InvokeCode.Arguments>
-          <InArgument x:TypeArguments="s:String[]" x:Key="in_ProcessName">
-            <VisualBasicValue x:TypeArguments="s:String[]" ExpressionText="{}{&quot;chrome&quot;}" />
-          </InArgument>
+          <InArgument x:TypeArguments="s:String[]" x:Key="in_ProcessName">[{"chrome"}]</InArgument>
         </ui:InvokeCode.Arguments>
       </ui:InvokeCode>
     </Sequence>
@@ -109,7 +109,7 @@
           <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="616,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Test Case Started.&quot;]" />
+      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="616,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Test Case has started.&quot;]" />
       <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Demo Web Shop - Google Chrome" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="616,2768.8" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="5ef5eb5e-6032-47a0-8d0c-837bf4192a86" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
