@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Demo Web Shop - Google Chrome",
+  "Type": "App",
+  "Id": "eZDIZH0vaE6om9ndjD007w",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/eZDIZH0vaE6om9ndjD007w",
+  "Created": "2026-11-24T18:11:59.8476323Z",
+  "Updated": "2026-11-24T18:11:59.8476323Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

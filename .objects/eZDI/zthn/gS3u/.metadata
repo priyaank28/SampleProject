@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Demo Web Shop. Checkout",
+  "Type": "Screen",
+  "Id": "gS3umReuMUSyA2vEIo5KTw",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/gS3umReuMUSyA2vEIo5KTw",
+  "ParentRef": "Lms5K0roLUOdQf9CmATlCA/zthn7Vp_e0WFQQNOFLj-9g",
+  "Created": "2026-11-24T18:36:49.9390044Z",
+  "Updated": "2026-11-24T18:36:49.9390044Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

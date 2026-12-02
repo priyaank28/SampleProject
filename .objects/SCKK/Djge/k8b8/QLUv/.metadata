@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT PCufk",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "QLUvpytl4EGbv1cBGywOnQ",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/QLUvpytl4EGbv1cBGywOnQ",
+  "ParentRef": "Lms5K0roLUOdQf9CmATlCA/k8b8QUPKDUWA-SAfKjP5_A",
+  "Created": "2026-11-26T11:08:24.9690902Z",
+  "Updated": "2026-11-26T11:08:24.9690902Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

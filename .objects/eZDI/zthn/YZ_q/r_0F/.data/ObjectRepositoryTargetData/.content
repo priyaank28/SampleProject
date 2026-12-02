@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Iap81PIrzk6mHIOFvcuBtA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="demowebshop.tricentis.com/checkout/completed" DesignTimeRectangle="404, 521, 1111, 41" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='title' tag='DIV' visibleinnertext='Your order has been successfully processed!' /&gt;" Guid="f068d2a2-d67f-4ffc-ad7c-21761c2e8b68" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Demo Web Shop. Checkout' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="476aebc9a36972b03e4c154291e710d9.jpg" xmlns="">0xGNN_tm4fESpsSwAweI7kA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

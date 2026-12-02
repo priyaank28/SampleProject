@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="T0-fxfuF40CqPUQsmDY87w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="demowebshop.tricentis.com/blue-and-green-sneaker" DesignTimeRectangle="1219, 890, 128, 35" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='add-to-cart-button-28' tag='INPUT' /&gt;" Guid="09be9cb7-251f-4c11-ae55-77551433bee3" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Demo Web Shop. Blue and green Sneaker' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="8a0781a5337721f75bbf31a7e8e5aac5.jpg" xmlns="">0qCqQN95kgkqzUDp2I57_Bw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

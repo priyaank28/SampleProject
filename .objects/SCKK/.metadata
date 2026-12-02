@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Rpa Challenge",
+  "Type": "App",
+  "Id": "SCKKP5P6q02AukPgEeGzrQ",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/SCKKP5P6q02AukPgEeGzrQ",
+  "Created": "2026-11-26T11:03:40.1762398Z",
+  "Updated": "2026-11-26T11:03:40.1762398Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

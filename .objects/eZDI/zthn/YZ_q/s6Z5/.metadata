@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Shopping cart (1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "s6Z5FQCw_0C3hGxaSymwtw",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/s6Z5FQCw_0C3hGxaSymwtw",
+  "ParentRef": "Lms5K0roLUOdQf9CmATlCA/YZ_q5Qbkt02AiqQTO78IRg",
+  "Created": "2026-11-24T18:26:42.3723526Z",
+  "Updated": "2026-11-24T18:26:42.3723526Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

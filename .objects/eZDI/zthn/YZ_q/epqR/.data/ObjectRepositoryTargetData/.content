@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nnw0tq2Hsk2ToRiBix02jw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="demowebshop.tricentis.com/login" DesignTimeRectangle="1248, 616, 220, 25" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='Password' tag='INPUT' /&gt;" Guid="ca571553-24c0-4ce2-a549-6261176a7b5d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Demo Web Shop. Login' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="fde9b4bfb56787036c5dd3c1bf41d4a1.jpg" xmlns="">0KDz7REiqP0StCWJv7E_FqQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

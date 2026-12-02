@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT 1KCaL",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "rUXCWaNaqU61iWXyoW8ueQ",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/rUXCWaNaqU61iWXyoW8ueQ",
+  "ParentRef": "Lms5K0roLUOdQf9CmATlCA/k8b8QUPKDUWA-SAfKjP5_A",
+  "Created": "2026-11-26T11:04:34.8347684Z",
+  "Updated": "2026-11-26T11:04:34.8347684Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
