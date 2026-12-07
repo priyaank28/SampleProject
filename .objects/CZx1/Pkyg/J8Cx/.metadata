@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge My Software Team - Board - Jira(1)",
+  "Type": "Screen",
+  "Id": "J8Cx3kHSMkKtcCM0ZzcT7Q",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/J8Cx3kHSMkKtcCM0ZzcT7Q",
+  "ParentRef": "Lms5K0roLUOdQf9CmATlCA/PkygI2uV1USNKZfcyXxrJQ",
+  "Created": "2026-12-04T06:21:36.8745943Z",
+  "Updated": "2026-12-04T06:21:36.8745943Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

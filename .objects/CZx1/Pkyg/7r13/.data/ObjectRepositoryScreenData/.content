@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="JV4vWfmgiU2Tj2o5H3IfhA" Reference="Lms5K0roLUOdQf9CmATlCA/7r131kTtEUmk4tRY6Bps_g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1158" BrowserType="Edge" ContentHash="JftThX_izUu5gcEyNOfSLw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALEgAACxIB0t1+/AAAAdBJREFUWEfNl79Lw0AUx/MnOCZbJ/8D94D+Bf4Fbr0uVmfRSaeK7Sa4tG6io+LmqGsFBzGJBKoIpRYpVBFEIt+UlLt3+dFLLsEHHwp9uXvfe+9dLmcYxEzm2lbDbZvM8U3mBjqwGm7fZF7XZH6NxptbbctfmgWWJ9CJVXfbiBUXvE8fLgvEEkRUsXIKMhEGR12os0JsY9YckqMSLOZ0kP7Kai/j+dh2MY7F2Dh+C5q9YSrrR6/SOJ5CAq7vp0GWDd5/pHE8hQQgA1lWqgBweDWmMQUrXQBY2fGFfph8/uoXgGbCZFls9obhr3YBy9vPwsqSrHU5LkcA2L0YCcHiDAL43aFVAFg9GARnd5Pg4eU7nJxmBQJQrsIC0FSYLA3Umw8WCcD4aHfkFnBy8yFMnGRJAgB2R+434dr+QJg4yVAS3ngBi5AoAKAMfEfHGZ7j+0CrgAikMXrJUEHw87ujFAE8t09fkgDQPB2Gvr3zkTQmDWUB9ASkflWUBbTI4UP9qigLwNbim476VTHyXEBQ70gE9alg1Z2+YTGvQx2LEB3B9H81vC5KYMuOqnicXdXyZqEI4Sf5v7mazUVUkAmsXArOG+piMqenNyOOj8DhVYzYH3KuCs2Pn2MfAAAAAElFTkSuQmCC" Reference="Lms5K0roLUOdQf9CmATlCA/7r131kTtEUmk4tRY6Bps_g" Selector="&lt;html app='msedge.exe' title='My Software Team - Board - Jira' /&gt;" Url="https://tsp-team-bqa0825r.atlassian.net/jira/software/projects/KAN/boards/2?filter=&amp;groupBy=none" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="90a18b3f30343b50fce3ef10d2db499e.jpg" xmlns="">0YssGopVa_USvQ0W2cFq6Ag</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

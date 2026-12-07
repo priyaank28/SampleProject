@@ -113,7 +113,7 @@
       <AssemblyReference>Microsoft.Extensions.DependencyModel</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="Given / When / Then test case, run inside the TestExecutionTemplate: Config is loaded and SetUp has run before Given; TearDown runs after Then. Read settings as Config(&quot;Name&quot;).&#xA;Screenshots: a test that throws is captured by the template. To keep evidence at a step, add a Verify Expression on True with Take screenshot on success; it appears in Test Manager inline with the run." DisplayName="Test case" sap:VirtualizedContainerService.HintSize="649.6,2352.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap2010:Annotation.AnnotationText="Given / When / Then test case, run inside the TestExecutionTemplate: Config is loaded and SetUp has run before Given; TearDown runs after Then. Read settings as Config(&quot;Name&quot;).&#xA;Screenshots: a test that throws is captured by the template. To keep evidence at a step, add a Verify Expression on True with Take screenshot on success; it appears in Test Manager inline with the run." DisplayName="Test case" sap:VirtualizedContainerService.HintSize="788.8,3684" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="RowStatus" />
       <Variable x:TypeArguments="x:Boolean" Name="RowCompleted" />
@@ -131,7 +131,7 @@
         <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap2010:Annotation.AnnotationText="Given: the preconditions - bring the application to the state the test starts from." DisplayName="... Given" sap:VirtualizedContainerService.HintSize="649.6,351.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence sap2010:Annotation.AnnotationText="Given: the preconditions - bring the application to the state the test starts from." DisplayName="... Given" sap:VirtualizedContainerService.HintSize="788.8,351.2" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -143,18 +143,18 @@
         <ui:InvokeWorkflowFile.Arguments>
           <InArgument x:TypeArguments="x:String" x:Key="in_FilePath">Data\Input.xlsx</InArgument>
           <InArgument x:TypeArguments="x:String" x:Key="in_SheetName">Sheet1</InArgument>
-          <InArgument x:TypeArguments="sd:DataTable" x:Key="out_InputData">[dt]</InArgument>
+          <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_InputData" />
         </ui:InvokeWorkflowFile.Arguments>
       </ui:InvokeWorkflowFile>
     </Sequence>
-    <Sequence sap2010:Annotation.AnnotationText="When: the action - perform the steps under test." DisplayName="... When" sap:VirtualizedContainerService.HintSize="649.6,1072" sap2010:WorkflowViewState.IdRef="Sequence_3">
+    <Sequence sap2010:Annotation.AnnotationText="When: the action - perform the steps under test." DisplayName="... When" sap:VirtualizedContainerService.HintSize="788.8,2403.2" sap2010:WorkflowViewState.IdRef="Sequence_3">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
           <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <Assign DisplayName="Assign | Row Number" sap:VirtualizedContainerService.HintSize="616,174.4" sap2010:WorkflowViewState.IdRef="Assign_5">
+      <Assign DisplayName="Assign | Row Number" sap:VirtualizedContainerService.HintSize="755.2,174.4" sap2010:WorkflowViewState.IdRef="Assign_5">
         <Assign.To>
           <OutArgument x:TypeArguments="x:Int32">[RowNumber]</OutArgument>
         </Assign.To>
@@ -162,19 +162,19 @@
           <InArgument x:TypeArguments="x:Int32">0</InArgument>
         </Assign.Value>
       </Assign>
-      <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="616,805.6" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+      <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="755.2,2136.8" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
         <ui:ForEachRow.Body>
           <ActivityAction x:TypeArguments="sd:DataRow">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="511.2,632.8" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="753.6,1964" sap2010:WorkflowViewState.IdRef="Sequence_5">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="477.6,304.8" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+              <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="720,304.8" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
                 <ui:MultipleAssign.AssignOperations>
                   <scg:List x:TypeArguments="ui:AssignOperation" Capacity="8">
                     <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
@@ -238,7 +238,7 @@
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </ui:MultipleAssign>
-              <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" Condition="[Not RowCompleted AndAlso RetryCount &lt;= MaxRetry]" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="477.6,56.8" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1">
+              <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" Condition="[Not RowCompleted AndAlso RetryCount &lt;= MaxRetry]" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="720,1388" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1">
                 <ui:InterruptibleDoWhile.Body>
                   <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="718.4,1257.6" sap2010:WorkflowViewState.IdRef="Sequence_10">
                     <sap:WorkflowViewStateService.ViewState>
@@ -440,18 +440,18 @@
                 </ui:InterruptibleDoWhile.Body>
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </ui:InterruptibleDoWhile>
-              <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{(RowNumber+1).ToString, &quot;InputData&quot;, RowStatus, AttemptsCount.ToString, RowError, &quot;Screenshot Path&quot;}]" DataTable="[dt_OutputReport]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="477.6,211.2" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+              <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{(RowNumber+1).ToString, &quot;InputData&quot;, RowStatus, AttemptsCount.ToString, RowError, &quot;Screenshot Path&quot;}]" DataTable="[dt_OutputReport]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="720,211.2" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
             </Sequence>
           </ActivityAction>
         </ui:ForEachRow.Body>
       </ui:ForEachRow>
     </Sequence>
-    <Sequence sap2010:Annotation.AnnotationText="Then: the outcome - assert the result with Verify activities." DisplayName="... Then" sap:VirtualizedContainerService.HintSize="649.6,906.4" sap2010:WorkflowViewState.IdRef="Sequence_4">
+    <Sequence sap2010:Annotation.AnnotationText="Then: the outcome - assert the result with Verify activities." DisplayName="... Then" sap:VirtualizedContainerService.HintSize="788.8,906.4" sap2010:WorkflowViewState.IdRef="Sequence_4">
       <Sequence.Variables>
         <Variable x:TypeArguments="x:Int32" Name="totalCount" />
         <Variable x:TypeArguments="x:Int32" Name="PassedCount" />
@@ -581,7 +581,7 @@
           <InArgument x:TypeArguments="x:String">[HTMLBody &amp; "&lt;/table&gt;&lt;p style='color:#666666; font-size:12px;'&gt;Generated automatically by UiPath Test Automation Framework.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"]</InArgument>
         </Assign.Value>
       </Assign>
-      <ui:SendOutlookMail Account="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Body="[HTMLBody]" ConnectionMode="Undefined" CreatedAfterSolutionSupport="False" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="616,317.6" sap2010:WorkflowViewState.IdRef="SendOutlookMail_1" Importance="Normal" IsBodyHtml="True" IsDraft="False" Sensitivity="Normal" Subject="Test Email" To="priyank@tsp.tech" UseISConnection="False">
+      <ui:SendOutlookMail Account="{x:Null}" Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Body="[HTMLBody]" ConnectionMode="LegacyConfiguration" CreatedAfterSolutionSupport="False" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="616,317.6" sap2010:WorkflowViewState.IdRef="SendOutlookMail_1" Importance="Normal" IsBodyHtml="True" IsDraft="False" Sensitivity="Normal" Subject="Test Email" To="priyank@tsp.tech" UseISConnection="False">
         <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
           <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
             <usau:BackupSlot.BackupValues>

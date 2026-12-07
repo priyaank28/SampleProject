@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge My Software Team - Board - Jira",
+  "Type": "App",
+  "Id": "CZx1sDrSj0WH6OmPVOIuUQ",
+  "Reference": "Lms5K0roLUOdQf9CmATlCA/CZx1sDrSj0WH6OmPVOIuUQ",
+  "Created": "2026-12-02T06:50:46.4305338Z",
+  "Updated": "2026-12-02T06:50:46.4305338Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.43.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

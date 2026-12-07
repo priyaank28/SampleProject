@@ -82,6 +82,13 @@
         "executionTemplateType": "Local",
         "executionTemplateInvokeIsolated": false,
         "fileName": "TestCases\\TC_UiBank.xaml"
+      },
+      {
+        "editingStatus": "InProgress",
+        "testCaseId": "85559769-8d80-4715-a054-e4d35f946134",
+        "testCaseType": "TestCase",
+        "executionTemplateInvokeIsolated": false,
+        "fileName": "TestCases\\TestCase2.xaml"
       }
     ],
     "saveToCloud": false
